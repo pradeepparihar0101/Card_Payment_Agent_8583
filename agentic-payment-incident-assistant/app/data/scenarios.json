@@ -1,0 +1,40 @@
+{
+  "issuer_timeout": {
+    "title": "Issuer timeout (rule-only)",
+    "description": "E-commerce authorisations to one issuer destination show response code 91 and timeout logs.",
+    "transactions": [
+      {"transaction_id":"TX1001","correlation_id":"C1001","mti":"0100","amount":125.50,"channel":"ECOM","merchant_id":"M100","destination":"ISSUER_SIM_02","response_code":"91","status":"FAILED","event_time":"2026-12-13T10:32:14"},
+      {"transaction_id":"TX1002","correlation_id":"C1002","mti":"0100","amount":88.00,"channel":"ECOM","merchant_id":"M100","destination":"ISSUER_SIM_02","response_code":"91","status":"FAILED","event_time":"2026-12-13T10:33:08"},
+      {"transaction_id":"TX1003","correlation_id":"C1003","mti":"0100","amount":42.10,"channel":"POS","merchant_id":"M205","destination":"ISSUER_SIM_01","response_code":"00","status":"APPROVED","event_time":"2026-12-13T10:33:22"}
+    ],
+    "logs": [
+      {"correlation_id":"C1001","component":"issuer-connector","level":"ERROR","event_time":"2026-12-13T10:32:15","message":"Issuer connector timeout while waiting for ISSUER_SIM_02"},
+      {"correlation_id":"C1002","component":"issuer-connector","level":"ERROR","event_time":"2026-12-13T10:33:09","message":"ISSUER_SIM_02 timed out after configured wait period"}
+    ]
+  },
+  "database_pool": {
+    "title": "Database pool exhaustion (rule-only)",
+    "description": "Several channels fail while the application log reports exhausted database connections.",
+    "transactions": [
+      {"transaction_id":"TX2001","correlation_id":"C2001","mti":"0200","amount":10.00,"channel":"POS","merchant_id":"M201","destination":"SWITCH_DB","response_code":"96","status":"FAILED","event_time":"2026-12-13T11:05:01"},
+      {"transaction_id":"TX2002","correlation_id":"C2002","mti":"0200","amount":15.00,"channel":"ATM","merchant_id":"M202","destination":"SWITCH_DB","response_code":"96","status":"FAILED","event_time":"2026-12-13T11:05:04"}
+    ],
+    "logs": [
+      {"correlation_id":"C2001","component":"authorisation-service","level":"ERROR","event_time":"2026-12-13T11:05:01","message":"Database connection pool exhausted; no connection available"},
+      {"correlation_id":"C2002","component":"authorisation-service","level":"ERROR","event_time":"2026-12-13T11:05:04","message":"Database connection error while loading card account"}
+    ]
+  },
+  "ambiguous": {
+    "title": "Ambiguous decline increase (optional AI)",
+    "description": "A merchant has mixed declines with no decisive infrastructure error.",
+    "transactions": [
+      {"transaction_id":"TX3001","correlation_id":"C3001","mti":"0100","amount":500.00,"channel":"ECOM","merchant_id":"M900","destination":"ISSUER_SIM_03","response_code":"05","status":"DECLINED","event_time":"2026-12-13T12:15:01"},
+      {"transaction_id":"TX3002","correlation_id":"C3002","mti":"0100","amount":505.00,"channel":"ECOM","merchant_id":"M900","destination":"ISSUER_SIM_03","response_code":"51","status":"DECLINED","event_time":"2026-12-13T12:16:02"},
+      {"transaction_id":"TX3003","correlation_id":"C3003","mti":"0100","amount":12.00,"channel":"ECOM","merchant_id":"M900","destination":"ISSUER_SIM_03","response_code":"00","status":"APPROVED","event_time":"2026-12-13T12:17:03"}
+    ],
+    "logs": [
+      {"correlation_id":"C3001","component":"risk-adapter","level":"INFO","event_time":"2026-12-13T12:15:01","message":"Risk decision returned normally"},
+      {"correlation_id":"C3002","component":"issuer-connector","level":"INFO","event_time":"2026-12-13T12:16:02","message":"Issuer response received successfully"}
+    ]
+  }
+}
