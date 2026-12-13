@@ -1,0 +1,3 @@
+transaction_id,correlation_id,mti,amount,channel,merchant_id,destination,response_code,status,event_time
+U1,UC1,0100,125.50,ECOM,M100,ISSUER_2,91,FAILED,2026-12-13T10:32:14
+U2,UC2,0100,88.00,ECOM,M100,ISSUER_2,91,FAILED,2026-12-13T10:33:08

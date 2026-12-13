@@ -1,0 +1,61 @@
+{
+  "issuer_timeout": {
+    "title": "Issuer timeout",
+    "description": "Prepared synthetic scenario",
+    "transactions": [
+      {
+        "transaction_id": "T1",
+        "correlation_id": "C1",
+        "response_code": "91",
+        "destination": "ISSUER_2",
+        "merchant_id": "M1"
+      },
+      {
+        "transaction_id": "T2",
+        "correlation_id": "C2",
+        "response_code": "91",
+        "destination": "ISSUER_2",
+        "merchant_id": "M1"
+      },
+      {
+        "transaction_id": "T3",
+        "correlation_id": "C3",
+        "response_code": "00",
+        "destination": "ISSUER_1",
+        "merchant_id": "M2"
+      }
+    ],
+    "logs": [
+      {
+        "correlation_id": "C1",
+        "component": "issuer-connector",
+        "message": "Issuer connector timeout"
+      },
+      {
+        "correlation_id": "C2",
+        "component": "issuer-connector",
+        "message": "Issuer timed out"
+      }
+    ]
+  },
+  "ambiguous": {
+    "title": "Ambiguous decline",
+    "description": "Prepared uncertain scenario",
+    "transactions": [
+      {
+        "transaction_id": "T4",
+        "correlation_id": "C4",
+        "response_code": "05",
+        "destination": "ISSUER_3",
+        "merchant_id": "M9"
+      }
+    ],
+    "logs": [
+      {
+        "correlation_id": "C4",
+        "component": "issuer-connector",
+        "message": "Issuer response received"
+      }
+    ]
+  }
+}

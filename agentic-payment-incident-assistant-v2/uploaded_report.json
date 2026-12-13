@@ -1,0 +1,53 @@
+{
+  "incident": "Uploaded incident",
+  "evidence": {
+    "total_transactions": 2,
+    "failed_transactions": 2,
+    "response_codes": {
+      "91": 2
+    },
+    "dominant_response_code": "91",
+    "affected_destinations": [
+      "ISSUER_2"
+    ],
+    "affected_merchants": [
+      "M100"
+    ],
+    "log_patterns": [
+      "issuer_timeout"
+    ],
+    "relevant_logs": [
+      {
+        "event_time": "2026-12-13T10:32:15",
+        "level": "ERROR",
+        "component": "issuer-connector",
+        "correlation_id": "UC1",
+        "message": "Issuer connector timeout"
+      },
+      {
+        "event_time": "2026-12-13T10:33:09",
+        "level": "ERROR",
+        "component": "issuer-connector",
+        "correlation_id": "UC2",
+        "message": "Issuer timed out"
+      }
+    ],
+    "components": [
+      "issuer-connector"
+    ],
+    "matched_correlation_ids": [
+      "UC1",
+      "UC2"
+    ],
+    "matched_count": 2,
+    "unmatched_transaction_ids": [],
+    "unmatched_log_ids": []
+  },
+  "conclusion": {
+    "status": "determined",
+    "root_cause": "Issuer destination unavailable or timing out.",
+    "confidence": "high",
+    "next_step": "Check connector health, network reachability, timeout and reversal handling."
+  },
+  "ai": null
+}
