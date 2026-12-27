@@ -1,0 +1,300 @@
+2026-12-13T10:00:00.200000|INFO|issuer-connector|C08500000000|Authorisation approved
+2026-12-13T10:00:02.200000|INFO|issuer-connector|C08500000001|Authorisation approved
+2026-12-13T10:00:04.200000|INFO|issuer-connector|C08500000002|Authorisation approved
+2026-12-13T10:00:06.200000|INFO|issuer-connector|C08500000003|Authorisation approved
+2026-12-13T10:00:08.200000|INFO|issuer-connector|C08500000004|Authorisation approved
+2026-12-13T10:00:10.200000|WARN|issuer-connector|C08500000005|Insufficient funds
+2026-12-13T10:00:12.200000|INFO|issuer-connector|C08500000006|Authorisation approved
+2026-12-13T10:00:14.200000|INFO|issuer-connector|C08500000007|Authorisation approved
+2026-12-13T10:00:16.200000|INFO|issuer-connector|C08500000008|Authorisation approved
+2026-12-13T10:00:18.200000|INFO|issuer-connector|C08500000009|Authorisation approved
+2026-12-13T10:00:20.200000|INFO|issuer-connector|C08500000010|Authorisation approved
+2026-12-13T10:00:22.200000|INFO|issuer-connector|C08500000011|Authorisation approved
+2026-12-13T10:00:24.200000|INFO|issuer-connector|C08500000012|Authorisation approved
+2026-12-13T10:00:26.200000|INFO|issuer-connector|C08500000013|Authorisation approved
+2026-12-13T10:00:28.200000|WARN|issuer-connector|C08500000014|Issuer declined transaction
+2026-12-13T10:00:30.200000|WARN|issuer-connector|C08500000015|Issuer declined transaction
+2026-12-13T10:00:32.200000|INFO|issuer-connector|C08500000016|Authorisation approved
+2026-12-13T10:00:34.200000|INFO|issuer-connector|C08500000017|Authorisation approved
+2026-12-13T10:00:36.200000|INFO|issuer-connector|C08500000018|Authorisation approved
+2026-12-13T10:00:38.200000|INFO|issuer-connector|C08500000019|Authorisation approved
+2026-12-13T10:00:40.200000|INFO|issuer-connector|C08500000020|Authorisation approved
+2026-12-13T10:00:42.200000|WARN|issuer-connector|C08500000021|Issuer declined transaction
+2026-12-13T10:00:44.200000|INFO|issuer-connector|C08500000022|Authorisation approved
+2026-12-13T10:00:46.200000|INFO|issuer-connector|C08500000023|Authorisation approved
+2026-12-13T10:00:48.200000|INFO|issuer-connector|C08500000024|Authorisation approved
+2026-12-13T10:00:50.200000|ERROR|payment-switch|C08500000025|System malfunction
+2026-12-13T10:00:52.200000|INFO|issuer-connector|C08500000026|Authorisation approved
+2026-12-13T10:00:54.200000|WARN|issuer-connector|C08500000027|Issuer declined transaction
+2026-12-13T10:00:56.200000|INFO|issuer-connector|C08500000028|Authorisation approved
+2026-12-13T10:00:58.200000|INFO|issuer-connector|C08500000029|Authorisation approved
+2026-12-13T10:01:00.200000|INFO|issuer-connector|C08500000030|Authorisation approved
+2026-12-13T10:01:02.200000|INFO|issuer-connector|C08500000031|Authorisation approved
+2026-12-13T10:01:04.200000|INFO|issuer-connector|C08500000032|Authorisation approved
+2026-12-13T10:01:06.200000|INFO|issuer-connector|C08500000033|Authorisation approved
+2026-12-13T10:01:08.200000|INFO|issuer-connector|C08500000034|Authorisation approved
+2026-12-13T10:01:10.200000|INFO|issuer-connector|C08500000035|Authorisation approved
+2026-12-13T10:01:12.200000|INFO|issuer-connector|C08500000036|Authorisation approved
+2026-12-13T10:01:14.200000|INFO|issuer-connector|C08500000037|Authorisation approved
+2026-12-13T10:01:16.200000|INFO|issuer-connector|C08500000038|Authorisation approved
+2026-12-13T10:01:18.200000|INFO|issuer-connector|C08500000039|Authorisation approved
+2026-12-13T10:01:20.200000|INFO|issuer-connector|C08500000040|Authorisation approved
+2026-12-13T10:01:22.200000|INFO|issuer-connector|C08500000041|Authorisation approved
+2026-12-13T10:01:24.200000|INFO|issuer-connector|C08500000042|Authorisation approved
+2026-12-13T10:01:26.200000|INFO|issuer-connector|C08500000043|Authorisation approved
+2026-12-13T10:01:28.200000|INFO|issuer-connector|C08500000044|Authorisation approved
+2026-12-13T10:01:30.200000|INFO|issuer-connector|C08500000045|Authorisation approved
+2026-12-13T10:01:32.200000|INFO|issuer-connector|C08500000046|Authorisation approved
+2026-12-13T10:01:34.200000|WARN|issuer-connector|C08500000047|Issuer declined transaction
+2026-12-13T10:01:36.200000|INFO|issuer-connector|C08500000048|Authorisation approved
+2026-12-13T10:01:38.200000|INFO|issuer-connector|C08500000049|Authorisation approved
+2026-12-13T10:01:40.200000|INFO|issuer-connector|C08500000050|Authorisation approved
+2026-12-13T10:01:42.200000|INFO|issuer-connector|C08500000051|Authorisation approved
+2026-12-13T10:01:44.200000|INFO|issuer-connector|C08500000052|Authorisation approved
+2026-12-13T10:01:46.200000|INFO|issuer-connector|C08500000053|Authorisation approved
+2026-12-13T10:01:48.200000|INFO|issuer-connector|C08500000054|Authorisation approved
+2026-12-13T10:01:50.200000|INFO|issuer-connector|C08500000055|Authorisation approved
+2026-12-13T10:01:52.200000|INFO|issuer-connector|C08500000056|Authorisation approved
+2026-12-13T10:01:54.200000|INFO|issuer-connector|C08500000057|Authorisation approved
+2026-12-13T10:01:56.200000|INFO|issuer-connector|C08500000058|Authorisation approved
+2026-12-13T10:01:58.200000|WARN|issuer-connector|C08500000059|Issuer declined transaction
+2026-12-13T10:02:00.200000|INFO|issuer-connector|C08500000060|Authorisation approved
+2026-12-13T10:02:02.200000|INFO|issuer-connector|C08500000061|Authorisation approved
+2026-12-13T10:02:04.200000|INFO|issuer-connector|C08500000062|Authorisation approved
+2026-12-13T10:02:06.200000|INFO|issuer-connector|C08500000063|Authorisation approved
+2026-12-13T10:02:08.200000|INFO|issuer-connector|C08500000064|Authorisation approved
+2026-12-13T10:02:10.200000|INFO|issuer-connector|C08500000065|Authorisation approved
+2026-12-13T10:02:12.200000|INFO|issuer-connector|C08500000066|Authorisation approved
+2026-12-13T10:02:14.200000|INFO|issuer-connector|C08500000067|Authorisation approved
+2026-12-13T10:02:16.200000|INFO|issuer-connector|C08500000068|Authorisation approved
+2026-12-13T10:02:18.200000|INFO|issuer-connector|C08500000069|Authorisation approved
+2026-12-13T10:02:20.200000|INFO|issuer-connector|C08500000070|Authorisation approved
+2026-12-13T10:02:22.200000|INFO|issuer-connector|C08500000071|Authorisation approved
+2026-12-13T10:02:24.200000|INFO|issuer-connector|C08500000072|Authorisation approved
+2026-12-13T10:02:26.200000|INFO|issuer-connector|C08500000073|Authorisation approved
+2026-12-13T10:02:28.200000|INFO|issuer-connector|C08500000074|Authorisation approved
+2026-12-13T10:02:30.200000|INFO|issuer-connector|C08500000075|Authorisation approved
+2026-12-13T10:02:32.200000|INFO|issuer-connector|C08500000076|Authorisation approved
+2026-12-13T10:02:34.200000|INFO|issuer-connector|C08500000077|Authorisation approved
+2026-12-13T10:02:36.200000|INFO|issuer-connector|C08500000078|Authorisation approved
+2026-12-13T10:02:38.200000|ERROR|payment-switch|C08500000079|System malfunction
+2026-12-13T10:02:40.200000|INFO|issuer-connector|C08500000080|Authorisation approved
+2026-12-13T10:02:42.200000|WARN|issuer-connector|C08500000081|Insufficient funds
+2026-12-13T10:02:44.200000|INFO|issuer-connector|C08500000082|Authorisation approved
+2026-12-13T10:02:46.200000|INFO|issuer-connector|C08500000083|Authorisation approved
+2026-12-13T10:02:48.200000|INFO|issuer-connector|C08500000084|Authorisation approved
+2026-12-13T10:02:50.200000|INFO|issuer-connector|C08500000085|Authorisation approved
+2026-12-13T10:02:52.200000|INFO|issuer-connector|C08500000086|Authorisation approved
+2026-12-13T10:02:54.200000|INFO|issuer-connector|C08500000087|Authorisation approved
+2026-12-13T10:02:56.200000|INFO|issuer-connector|C08500000088|Authorisation approved
+2026-12-13T10:02:58.200000|INFO|issuer-connector|C08500000089|Authorisation approved
+2026-12-13T10:03:00.200000|WARN|issuer-connector|C08500000090|Issuer declined transaction
+2026-12-13T10:03:02.200000|INFO|issuer-connector|C08500000091|Authorisation approved
+2026-12-13T10:03:04.200000|INFO|issuer-connector|C08500000092|Authorisation approved
+2026-12-13T10:03:06.200000|INFO|issuer-connector|C08500000093|Authorisation approved
+2026-12-13T10:03:08.200000|WARN|issuer-connector|C08500000094|Issuer declined transaction
+2026-12-13T10:03:10.200000|INFO|issuer-connector|C08500000095|Authorisation approved
+2026-12-13T10:03:12.200000|INFO|issuer-connector|C08500000096|Authorisation approved
+2026-12-13T10:03:14.200000|INFO|issuer-connector|C08500000097|Authorisation approved
+2026-12-13T10:03:16.200000|INFO|issuer-connector|C08500000098|Authorisation approved
+2026-12-13T10:03:18.200000|INFO|issuer-connector|C08500000099|Authorisation approved
+2026-12-13T10:03:20.200000|INFO|issuer-connector|C08500000100|Authorisation approved
+2026-12-13T10:03:22.200000|INFO|issuer-connector|C08500000101|Authorisation approved
+2026-12-13T10:03:24.200000|ERROR|issuer-connector|C08500000102|Issuer connection timeout
+2026-12-13T10:03:26.200000|INFO|issuer-connector|C08500000103|Authorisation approved
+2026-12-13T10:03:28.200000|INFO|issuer-connector|C08500000104|Authorisation approved
+2026-12-13T10:03:30.200000|INFO|issuer-connector|C08500000105|Authorisation approved
+2026-12-13T10:03:32.200000|INFO|issuer-connector|C08500000106|Authorisation approved
+2026-12-13T10:03:34.200000|ERROR|payment-switch|C08500000107|System malfunction
+2026-12-13T10:03:36.200000|INFO|issuer-connector|C08500000108|Authorisation approved
+2026-12-13T10:03:38.200000|INFO|issuer-connector|C08500000109|Authorisation approved
+2026-12-13T10:03:40.200000|INFO|issuer-connector|C08500000110|Authorisation approved
+2026-12-13T10:03:42.200000|INFO|issuer-connector|C08500000111|Authorisation approved
+2026-12-13T10:03:44.200000|INFO|issuer-connector|C08500000112|Authorisation approved
+2026-12-13T10:03:46.200000|ERROR|issuer-connector|C08500000113|Issuer connection timeout
+2026-12-13T10:03:48.200000|ERROR|issuer-connector|C08500000114|Issuer connection timeout
+2026-12-13T10:03:50.200000|INFO|issuer-connector|C08500000115|Authorisation approved
+2026-12-13T10:03:52.200000|INFO|issuer-connector|C08500000116|Authorisation approved
+2026-12-13T10:03:54.200000|INFO|issuer-connector|C08500000117|Authorisation approved
+2026-12-13T10:03:56.200000|INFO|issuer-connector|C08500000118|Authorisation approved
+2026-12-13T10:03:58.200000|INFO|issuer-connector|C08500000119|Authorisation approved
+2026-12-13T10:04:00.200000|INFO|issuer-connector|C08500000120|Authorisation approved
+2026-12-13T10:04:02.200000|WARN|issuer-connector|C08500000121|Insufficient funds
+2026-12-13T10:04:04.200000|INFO|issuer-connector|C08500000122|Authorisation approved
+2026-12-13T10:04:06.200000|INFO|issuer-connector|C08500000123|Authorisation approved
+2026-12-13T10:04:08.200000|INFO|issuer-connector|C08500000124|Authorisation approved
+2026-12-13T10:04:10.200000|INFO|issuer-connector|C08500000125|Authorisation approved
+2026-12-13T10:04:12.200000|ERROR|issuer-connector|C08500000126|Issuer connection timeout
+2026-12-13T10:04:14.200000|INFO|issuer-connector|C08500000127|Authorisation approved
+2026-12-13T10:04:16.200000|ERROR|issuer-connector|C08500000128|Issuer connection timeout
+2026-12-13T10:04:18.200000|INFO|issuer-connector|C08500000129|Authorisation approved
+2026-12-13T10:04:20.200000|ERROR|issuer-connector|C08500000130|Issuer connection timeout
+2026-12-13T10:04:22.200000|INFO|issuer-connector|C08500000131|Authorisation approved
+2026-12-13T10:04:24.200000|WARN|issuer-connector|C08500000132|Insufficient funds
+2026-12-13T10:04:26.200000|ERROR|iso-parser|C08500000133|ISO 8583 format validation failed
+2026-12-13T10:04:28.200000|WARN|issuer-connector|C08500000134|Insufficient funds
+2026-12-13T10:04:30.200000|WARN|issuer-connector|C08500000135|Issuer declined transaction
+2026-12-13T10:04:32.200000|ERROR|issuer-connector|C08500000136|Issuer connection timeout
+2026-12-13T10:04:34.200000|INFO|issuer-connector|C08500000137|Authorisation approved
+2026-12-13T10:04:36.200000|INFO|issuer-connector|C08500000138|Authorisation approved
+2026-12-13T10:04:38.200000|ERROR|issuer-connector|C08500000139|Issuer connection timeout
+2026-12-13T10:04:40.200000|INFO|issuer-connector|C08500000140|Authorisation approved
+2026-12-13T10:04:42.200000|INFO|issuer-connector|C08500000141|Authorisation approved
+2026-12-13T10:04:44.200000|ERROR|issuer-connector|C08500000142|Issuer connection timeout
+2026-12-13T10:04:46.200000|INFO|issuer-connector|C08500000143|Authorisation approved
+2026-12-13T10:04:48.200000|INFO|issuer-connector|C08500000144|Authorisation approved
+2026-12-13T10:04:50.200000|INFO|issuer-connector|C08500000145|Authorisation approved
+2026-12-13T10:04:52.200000|INFO|issuer-connector|C08500000146|Authorisation approved
+2026-12-13T10:04:54.200000|ERROR|issuer-connector|C08500000147|Issuer connection timeout
+2026-12-13T10:04:56.200000|WARN|issuer-connector|C08500000148|Issuer declined transaction
+2026-12-13T10:04:58.200000|INFO|issuer-connector|C08500000149|Authorisation approved
+2026-12-13T10:05:00.200000|INFO|issuer-connector|C08500000150|Authorisation approved
+2026-12-13T10:05:02.200000|ERROR|issuer-connector|C08500000151|Issuer connection timeout
+2026-12-13T10:05:04.200000|INFO|issuer-connector|C08500000152|Authorisation approved
+2026-12-13T10:05:06.200000|WARN|issuer-connector|C08500000153|Issuer declined transaction
+2026-12-13T10:05:08.200000|INFO|issuer-connector|C08500000154|Authorisation approved
+2026-12-13T10:05:10.200000|ERROR|issuer-connector|C08500000155|Issuer connection timeout
+2026-12-13T10:05:12.200000|ERROR|issuer-connector|C08500000156|Issuer connection timeout
+2026-12-13T10:05:14.200000|INFO|issuer-connector|C08500000157|Authorisation approved
+2026-12-13T10:05:16.200000|WARN|issuer-connector|C08500000158|Issuer declined transaction
+2026-12-13T10:05:18.200000|INFO|issuer-connector|C08500000159|Authorisation approved
+2026-12-13T10:05:20.200000|INFO|issuer-connector|C08500000160|Authorisation approved
+2026-12-13T10:05:22.200000|ERROR|issuer-connector|C08500000161|Issuer connection timeout
+2026-12-13T10:05:24.200000|ERROR|issuer-connector|C08500000162|Issuer connection timeout
+2026-12-13T10:05:26.200000|ERROR|issuer-connector|C08500000163|Issuer connection timeout
+2026-12-13T10:05:28.200000|INFO|issuer-connector|C08500000164|Authorisation approved
+2026-12-13T10:05:30.200000|INFO|issuer-connector|C08500000165|Authorisation approved
+2026-12-13T10:05:32.200000|INFO|issuer-connector|C08500000166|Authorisation approved
+2026-12-13T10:05:34.200000|ERROR|issuer-connector|C08500000167|Issuer connection timeout
+2026-12-13T10:05:36.200000|ERROR|issuer-connector|C08500000168|Issuer connection timeout
+2026-12-13T10:05:38.200000|INFO|issuer-connector|C08500000169|Authorisation approved
+2026-12-13T10:05:40.200000|ERROR|issuer-connector|C08500000170|Issuer connection timeout
+2026-12-13T10:05:42.200000|ERROR|issuer-connector|C08500000171|Issuer connection timeout
+2026-12-13T10:05:44.200000|ERROR|issuer-connector|C08500000172|Issuer connection timeout
+2026-12-13T10:05:46.200000|INFO|issuer-connector|C08500000173|Authorisation approved
+2026-12-13T10:05:48.200000|ERROR|issuer-connector|C08500000174|Issuer connection timeout
+2026-12-13T10:05:50.200000|ERROR|issuer-connector|C08500000175|Issuer connection timeout
+2026-12-13T10:05:52.200000|ERROR|issuer-connector|C08500000176|Issuer connection timeout
+2026-12-13T10:05:54.200000|INFO|issuer-connector|C08500000177|Authorisation approved
+2026-12-13T10:05:56.200000|ERROR|issuer-connector|C08500000178|Issuer connection timeout
+2026-12-13T10:05:58.200000|INFO|issuer-connector|C08500000179|Authorisation approved
+2026-12-13T10:06:00.200000|ERROR|issuer-connector|C08500000180|Issuer connection timeout
+2026-12-13T10:06:02.200000|INFO|issuer-connector|C08500000181|Authorisation approved
+2026-12-13T10:06:04.200000|INFO|issuer-connector|C08500000182|Authorisation approved
+2026-12-13T10:06:06.200000|WARN|issuer-connector|C08500000183|Issuer declined transaction
+2026-12-13T10:06:08.200000|ERROR|issuer-connector|C08500000184|Issuer connection timeout
+2026-12-13T10:06:10.200000|ERROR|payment-switch|C08500000185|System malfunction
+2026-12-13T10:06:12.200000|ERROR|issuer-connector|C08500000186|Issuer connection timeout
+2026-12-13T10:06:14.200000|ERROR|issuer-connector|C08500000187|Issuer connection timeout
+2026-12-13T10:06:16.200000|INFO|issuer-connector|C08500000188|Authorisation approved
+2026-12-13T10:06:18.200000|ERROR|iso-parser|C08500000189|ISO 8583 format validation failed
+2026-12-13T10:06:20.200000|ERROR|issuer-connector|C08500000190|Issuer connection timeout
+2026-12-13T10:06:22.200000|ERROR|iso-parser|C08500000191|ISO 8583 format validation failed
+2026-12-13T10:06:24.200000|INFO|issuer-connector|C08500000192|Authorisation approved
+2026-12-13T10:06:26.200000|INFO|issuer-connector|C08500000193|Authorisation approved
+2026-12-13T10:06:28.200000|ERROR|issuer-connector|C08500000194|Issuer connection timeout
+2026-12-13T10:06:30.200000|ERROR|issuer-connector|C08500000195|Issuer connection timeout
+2026-12-13T10:06:32.200000|WARN|issuer-connector|C08500000196|Insufficient funds
+2026-12-13T10:06:34.200000|INFO|issuer-connector|C08500000197|Authorisation approved
+2026-12-13T10:06:36.200000|ERROR|issuer-connector|C08500000198|Issuer connection timeout
+2026-12-13T10:06:38.200000|INFO|issuer-connector|C08500000199|Authorisation approved
+2026-12-13T10:06:40.200000|INFO|issuer-connector|C08500000200|Authorisation approved
+2026-12-13T10:06:42.200000|WARN|issuer-connector|C08500000201|Issuer declined transaction
+2026-12-13T10:06:44.200000|INFO|issuer-connector|C08500000202|Authorisation approved
+2026-12-13T10:06:46.200000|INFO|issuer-connector|C08500000203|Authorisation approved
+2026-12-13T10:06:48.200000|INFO|issuer-connector|C08500000204|Authorisation approved
+2026-12-13T10:06:50.200000|INFO|issuer-connector|C08500000205|Authorisation approved
+2026-12-13T10:06:52.200000|INFO|issuer-connector|C08500000206|Authorisation approved
+2026-12-13T10:06:54.200000|INFO|issuer-connector|C08500000207|Authorisation approved
+2026-12-13T10:06:56.200000|INFO|issuer-connector|C08500000208|Authorisation approved
+2026-12-13T10:06:58.200000|INFO|issuer-connector|C08500000209|Authorisation approved
+2026-12-13T10:07:00.200000|INFO|issuer-connector|C08500000210|Authorisation approved
+2026-12-13T10:07:02.200000|INFO|issuer-connector|C08500000211|Authorisation approved
+2026-12-13T10:07:04.200000|INFO|issuer-connector|C08500000212|Authorisation approved
+2026-12-13T10:07:06.200000|WARN|issuer-connector|C08500000213|Issuer declined transaction
+2026-12-13T10:07:08.200000|WARN|issuer-connector|C08500000214|Insufficient funds
+2026-12-13T10:07:10.200000|INFO|issuer-connector|C08500000215|Authorisation approved
+2026-12-13T10:07:12.200000|INFO|issuer-connector|C08500000216|Authorisation approved
+2026-12-13T10:07:14.200000|WARN|issuer-connector|C08500000217|Issuer declined transaction
+2026-12-13T10:07:16.200000|INFO|issuer-connector|C08500000218|Authorisation approved
+2026-12-13T10:07:18.200000|INFO|issuer-connector|C08500000219|Authorisation approved
+2026-12-13T10:07:20.200000|INFO|issuer-connector|C08500000220|Authorisation approved
+2026-12-13T10:07:22.200000|INFO|issuer-connector|C08500000221|Authorisation approved
+2026-12-13T10:07:24.200000|INFO|issuer-connector|C08500000222|Authorisation approved
+2026-12-13T10:07:26.200000|WARN|issuer-connector|C08500000223|Issuer declined transaction
+2026-12-13T10:07:28.200000|INFO|issuer-connector|C08500000224|Authorisation approved
+2026-12-13T10:07:30.200000|INFO|issuer-connector|C08500000225|Authorisation approved
+2026-12-13T10:07:32.200000|WARN|issuer-connector|C08500000226|Insufficient funds
+2026-12-13T10:07:34.200000|INFO|issuer-connector|C08500000227|Authorisation approved
+2026-12-13T10:07:36.200000|INFO|issuer-connector|C08500000228|Authorisation approved
+2026-12-13T10:07:38.200000|INFO|issuer-connector|C08500000229|Authorisation approved
+2026-12-13T10:07:40.200000|INFO|issuer-connector|C08500000230|Authorisation approved
+2026-12-13T10:07:42.200000|ERROR|issuer-connector|C08500000231|Issuer connection timeout
+2026-12-13T10:07:44.200000|WARN|issuer-connector|C08500000232|Issuer declined transaction
+2026-12-13T10:07:46.200000|ERROR|payment-switch|C08500000233|System malfunction
+2026-12-13T10:07:48.200000|ERROR|issuer-connector|C08500000234|Issuer connection timeout
+2026-12-13T10:07:50.200000|INFO|issuer-connector|C08500000235|Authorisation approved
+2026-12-13T10:07:52.200000|INFO|issuer-connector|C08500000236|Authorisation approved
+2026-12-13T10:07:54.200000|INFO|issuer-connector|C08500000237|Authorisation approved
+2026-12-13T10:07:56.200000|INFO|issuer-connector|C08500000238|Authorisation approved
+2026-12-13T10:07:58.200000|INFO|issuer-connector|C08500000239|Authorisation approved
+2026-12-13T10:08:00.200000|INFO|issuer-connector|C08500000240|Authorisation approved
+2026-12-13T10:08:02.200000|INFO|issuer-connector|C08500000241|Authorisation approved
+2026-12-13T10:08:04.200000|INFO|issuer-connector|C08500000242|Authorisation approved
+2026-12-13T10:08:06.200000|INFO|issuer-connector|C08500000243|Authorisation approved
+2026-12-13T10:08:08.200000|ERROR|payment-switch|C08500000244|System malfunction
+2026-12-13T10:08:10.200000|INFO|issuer-connector|C08500000245|Authorisation approved
+2026-12-13T10:08:12.200000|INFO|issuer-connector|C08500000246|Authorisation approved
+2026-12-13T10:08:14.200000|INFO|issuer-connector|C08500000247|Authorisation approved
+2026-12-13T10:08:16.200000|INFO|issuer-connector|C08500000248|Authorisation approved
+2026-12-13T10:08:18.200000|INFO|issuer-connector|C08500000249|Authorisation approved
+2026-12-13T10:08:20.200000|INFO|issuer-connector|C08500000250|Authorisation approved
+2026-12-13T10:08:22.200000|INFO|issuer-connector|C08500000251|Authorisation approved
+2026-12-13T10:08:24.200000|INFO|issuer-connector|C08500000252|Authorisation approved
+2026-12-13T10:08:26.200000|WARN|issuer-connector|C08500000253|Issuer declined transaction
+2026-12-13T10:08:28.200000|INFO|issuer-connector|C08500000254|Authorisation approved
+2026-12-13T10:08:30.200000|INFO|issuer-connector|C08500000255|Authorisation approved
+2026-12-13T10:08:32.200000|INFO|issuer-connector|C08500000256|Authorisation approved
+2026-12-13T10:08:34.200000|INFO|issuer-connector|C08500000257|Authorisation approved
+2026-12-13T10:08:36.200000|INFO|issuer-connector|C08500000258|Authorisation approved
+2026-12-13T10:08:38.200000|INFO|issuer-connector|C08500000259|Authorisation approved
+2026-12-13T10:08:40.200000|ERROR|issuer-connector|C08500000260|Issuer connection timeout
+2026-12-13T10:08:42.200000|ERROR|issuer-connector|C08500000261|Issuer connection timeout
+2026-12-13T10:08:44.200000|INFO|issuer-connector|C08500000262|Authorisation approved
+2026-12-13T10:08:46.200000|INFO|issuer-connector|C08500000263|Authorisation approved
+2026-12-13T10:08:48.200000|ERROR|issuer-connector|C08500000264|Issuer connection timeout
+2026-12-13T10:08:50.200000|INFO|issuer-connector|C08500000265|Authorisation approved
+2026-12-13T10:08:52.200000|WARN|issuer-connector|C08500000266|Insufficient funds
+2026-12-13T10:08:54.200000|INFO|issuer-connector|C08500000267|Authorisation approved
+2026-12-13T10:08:56.200000|INFO|issuer-connector|C08500000268|Authorisation approved
+2026-12-13T10:08:58.200000|INFO|issuer-connector|C08500000269|Authorisation approved
+2026-12-13T10:09:00.200000|INFO|issuer-connector|C08500000270|Authorisation approved
+2026-12-13T10:09:02.200000|INFO|issuer-connector|C08500000271|Authorisation approved
+2026-12-13T10:09:04.200000|INFO|issuer-connector|C08500000272|Authorisation approved
+2026-12-13T10:09:06.200000|INFO|issuer-connector|C08500000273|Authorisation approved
+2026-12-13T10:09:08.200000|INFO|issuer-connector|C08500000274|Authorisation approved
+2026-12-13T10:09:10.200000|INFO|issuer-connector|C08500000275|Authorisation approved
+2026-12-13T10:09:12.200000|INFO|issuer-connector|C08500000276|Authorisation approved
+2026-12-13T10:09:14.200000|INFO|issuer-connector|C08500000277|Authorisation approved
+2026-12-13T10:09:16.200000|INFO|issuer-connector|C08500000278|Authorisation approved
+2026-12-13T10:09:18.200000|INFO|issuer-connector|C08500000279|Authorisation approved
+2026-12-13T10:09:20.200000|INFO|issuer-connector|C08500000280|Authorisation approved
+2026-12-13T10:09:22.200000|INFO|issuer-connector|C08500000281|Authorisation approved
+2026-12-13T10:09:24.200000|INFO|issuer-connector|C08500000282|Authorisation approved
+2026-12-13T10:09:26.200000|INFO|issuer-connector|C08500000283|Authorisation approved
+2026-12-13T10:09:28.200000|INFO|issuer-connector|C08500000284|Authorisation approved
+2026-12-13T10:09:30.200000|INFO|issuer-connector|C08500000285|Authorisation approved
+2026-12-13T10:09:32.200000|INFO|issuer-connector|C08500000286|Authorisation approved
+2026-12-13T10:09:34.200000|INFO|issuer-connector|C08500000287|Authorisation approved
+2026-12-13T10:09:36.200000|INFO|issuer-connector|C08500000288|Authorisation approved
+2026-12-13T10:09:38.200000|INFO|issuer-connector|C08500000289|Authorisation approved
+2026-12-13T10:09:40.200000|INFO|issuer-connector|C08500000290|Authorisation approved
+2026-12-13T10:09:42.200000|INFO|issuer-connector|C08500000291|Authorisation approved
+2026-12-13T10:09:44.200000|INFO|issuer-connector|C08500000292|Authorisation approved
+2026-12-13T10:09:46.200000|WARN|issuer-connector|C08500000293|Issuer declined transaction
+2026-12-13T10:09:48.200000|INFO|issuer-connector|C08500000294|Authorisation approved
+2026-12-13T10:09:50.200000|ERROR|issuer-connector|C08500000295|Issuer connection timeout
+2026-12-13T10:09:52.200000|INFO|issuer-connector|C08500000296|Authorisation approved
+2026-12-13T10:09:54.200000|INFO|issuer-connector|C08500000297|Authorisation approved
+2026-12-13T10:09:56.200000|INFO|issuer-connector|C08500000298|Authorisation approved
+2026-12-13T10:09:58.200000|INFO|issuer-connector|C08500000299|Authorisation approved
